@@ -1,0 +1,62 @@
+/* Social Sidebar */
+.social-sidebar {
+    position: fixed;
+    left: 2rem;
+    top: 55%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    z-index: 100;
+}
+
+.social-link {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    border-radius: 50%;
+    color: var(--text-color);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.social-link:hover {
+    transform: translateX(5px) scale(1.1);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.social-link svg {
+    width: 20px;
+    height: 20px;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.social-link:hover svg {
+    opacity: 1;
+}
+
+.monitor-line {
+    width: 1px;
+    height: 100px;
+    /* Length of the line connecting to bottom */
+    background: linear-gradient(to top, transparent, rgba(255, 255, 255, 0.3));
+    margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .social-sidebar {
+        display: none;
+        /* Hide on mobile if it clutters, or move to bottom flex row */
+    }
+}

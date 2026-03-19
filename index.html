@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nozel | Future Portfolio</title>
+    <meta name="description" content="A futuristic, high-end personal portfolio for Nozel.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/social.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/modal.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <nav class="glass-nav">
+        <a href="#" class="logo">
+            <svg class="logo-icon horror-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 3l-4 18M8 3l4 18M2 12h20M4 6l16 12M20 6L4 18"
+                    style="stroke-dasharray: 60; stroke-dashoffset: 0;" />
+            </svg>
+            <span class="logo-text horror-text">NOZEL</span>
+        </a>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#hero">Start</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <aside class="social-sidebar">
+        <a href="https://wa.me/919234946160" target="_blank" class="social-link" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                </path>
+            </svg>
+        </a>
+        <a href="https://t.me/nozel_bat" target="_blank" class="social-link" aria-label="Telegram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+        </a>
+        <a href="https://instagram.com/nozel.bat" target="_blank" class="social-link" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+        </a>
+        <a href="mailto:ashishkr870970367@gmail.com" class="social-link" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+        </a>
+        <div class="monitor-line"></div>
+    </aside>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1 class="fade-in-up">Visionary<br><span class="gradient-text">Creator</span></h1>
+                <p class="subtitle fade-in-up delay-1">Designing the future, one pixel at a time.</p>
+                <a href="#projects" class="cta-button fade-in-up delay-2">Explore Work</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title">The Architect</h2>
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <h3>Design</h3>
+                        <p>Crafting immersive interfaces with pixel-perfect precision and futuristic aesthetics.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <h3>Code</h3>
+                        <p>Building scalable, high-performance applications using cutting-edge technologies.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <h3>Vision</h3>
+                        <p>Bridging the gap between imagination and reality through digital experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2zM6 13h12M6 17h12"></path></svg>
+                        </div>
+                        <h2 class="stat-number gradient-text" data-target="45" data-suffix="+">0</h2>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <h2 class="stat-number gradient-text" data-target="30" data-suffix="+">0</h2>
+                        <p class="stat-label">Happy Customers</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6M6 20V10M18 20V4"></path></svg>
+                        </div>
+                        <h2 class="stat-number gradient-text" data-target="3" data-suffix=" Years">0</h2>
+                        <p class="stat-label">Experience</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Protocol Section -->
+        <section id="process">
+            <div class="container">
+                <h2 class="section-title">The Algorithm</h2>
+                <div class="process-timeline">
+                    <div class="process-step glass-card fade-in-up">
+                        <div class="step-number">01</div>
+                        <h3>Discovery</h3>
+                        <p>Deconstructing project requirements and identifying core objectives through strategic analysis.</p>
+                    </div>
+                    <div class="process-step glass-card fade-in-up delay-1">
+                        <div class="step-number">02</div>
+                        <h3>Architecture</h3>
+                        <p>Engineering the structural blueprint and UI framework with futuristic aesthetics and logic.</p>
+                    </div>
+                    <div class="process-step glass-card fade-in-up delay-2">
+                        <div class="step-number">03</div>
+                        <h3>Execution</h3>
+                        <p>High-performance development phase, bringing the vision to life with precision code.</p>
+                    </div>
+                    <div class="process-step glass-card fade-in-up delay-3">
+                        <div class="step-number">04</div>
+                        <h3>Optimization</h3>
+                        <p>Refining every pixel and line of code for maximum speed, security, and impact.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <h3>2023 - 2027</h3>
+                        <p><strong>B.Tech in Computer Science</strong><br>Final Semester. Specializing in Advanced
+                            Algorithms, AI Agents, and Full Stack Development.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <h3>2021 - 2023</h3>
+                        <p><strong>Higher Secondary (Science)</strong><br>Foundational studies in Physics, Chemistry,
+                            and Mathematics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2 class="section-title">Selected Works</h2>
+                <div class="project-grid">
+                    <!-- NOT ! AI -->
+                    <div class="project-tile" id="proj-not-ai">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-tag">AI Agent</span>
+                                <div class="project-year">2026</div>
+                            </div>
+                            <div class="project-info">
+                                <h3>NOT ! AI</h3>
+                                <p>Autonomous AI Coding Assistant</p>
+                                <a href="#" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+
+                    <!-- LAZYER -->
+                    <div class="project-tile" id="proj-lazyer">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-tag">Social Platform</span>
+                                <div class="project-year">2025</div>
+                            </div>
+                            <div class="project-info">
+                                <h3>LAZYER</h3>
+                                <p>Creative Idea Sharing Nexus</p>
+                                <a href="#" class="project-link">Explore Network</a>
+                            </div>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+
+                    <!-- CIVIONIX -->
+                    <div class="project-tile" id="proj-civionix">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-tag">Engineering AI</span>
+                                <div class="project-year">2026</div>
+                            </div>
+                            <div class="project-info">
+                                <h3>CIVIONIX</h3>
+                                <p>Civil Engineering Intelligence</p>
+                                <a href="#" class="project-link">View Specs</a>
+                            </div>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <h2 class="section-title">Services</h2>
+                <div class="capabilities-grid">
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom, responsive Web apps built with React, Next.js, and modern CSS.</p>
+                        <div class="tech-tags"><span>Web App</span><span>Landing Page</span></div>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>High-fidelity prototypes and user interfaces designed for impact and usability.</p>
+                        <div class="tech-tags"><span>Figma</span><span>Design System</span></div>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Consulting</h3>
+                        <p>Technical strategy and architectural decisions for your next big project.</p>
+                        <div class="tech-tags"><span>Architecture</span><span>Strategy</span></div>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="4 7 4 4 20 4 20 7"></polyline>
+                                <line x1="9" y1="20" x2="15" y2="20"></line>
+                                <line x1="12" y1="4" x2="12" y2="20"></line>
+                            </svg>
+                        </div>
+                        <h3>AI Integration</h3>
+                        <p>Deploying intelligent agents and automation to enhance your workflows.</p>
+                        <div class="tech-tags"><span>LLMs</span><span>Agents</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="capabilities">
+            <div class="container">
+                <h2 class="section-title">Core Capabilities</h2>
+                <div class="capabilities-grid">
+                    <!-- Frontend -->
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Frontend Architecture</h3>
+                        <p>Crafting scalable, high-performance web applications using modern frameworks like React and
+                            Vue. Designing satisfying component systems.</p>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+
+                    <!-- 3D & Motion -->
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Immersive 3D & Motion</h3>
+                        <p>Building interactive 3D experiences with Three.js and WebGL. Adding life to interfaces with
+                            GSAP and Framer Motion.</p>
+                        <div class="tech-tags">
+                            <span>Three.js</span>
+                            <span>WebGL</span>
+                            <span>GSAP</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <h3>Backend Systems</h3>
+                        <p>Architecting robust server-side solutions. API development, database management, and cloud
+                            infrastructure integration.</p>
+                        <div class="tech-tags">
+                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+
+                    <!-- UI/UX -->
+                    <div class="capability-card glass-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                                <path d="M2 2l7.586 7.586"></path>
+                                <circle cx="11" cy="11" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3>Product Design</h3>
+                        <p>Translating user needs into intuitive and beautiful interfaces. Prototyping, user research,
+                            and design system creation.</p>
+                        <div class="tech-tags">
+                            <span>Figma</span>
+                            <span>UI/UX</span>
+                            <span>Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating Ticker Background (Subtle) -->
+            <div class="skills-ticker-bg">
+                <div class="ticker-content-bg">
+                    <span>CREATIVITY</span><span>LOGIC</span><span>INNOVATION</span><span>FUTURE</span><span>DESIGN</span><span>CODE</span>
+                    <span>CREATIVITY</span><span>LOGIC</span><span>INNOVATION</span><span>FUTURE</span><span>DESIGN</span><span>CODE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+            <div class="container">
+                <h2 class="section-title">Client Transmissions</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card glass-card">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">Nozel transformed our vision into a masterpiece. The attention to detail and futuristic design language surpassed all our expectations.</p>
+                        <div class="client-info">
+                            <div class="client-avatar">SR</div>
+                            <div>
+                                <h4>Sarah Rivera</h4>
+                                <span>CEO, TechPulse Global</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">Incredible speed and high-precision code. The AI integration features provided for our platform were a game-changer.</p>
+                        <div class="client-info">
+                            <div class="client-avatar">MK</div>
+                            <div>
+                                <h4>Marcus Kane</h4>
+                                <span>CTO, NexaCore Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">A true visionary. Nozel doesn't just build websites; he builds digital experiences that leave a lasting impact on users.</p>
+                        <div class="client-info">
+                            <div class="client-avatar">EL</div>
+                            <div>
+                                <h4>Elena Low</h4>
+                                <span>Creative Director, VibeDesign</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Guarantee Section -->
+        <section id="trust-protocol">
+            <div class="container">
+                <div class="trust-card glass-card">
+                    <div class="trust-header">
+                        <div class="trust-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 11 12 2 2 11"></polyline>
+                                <polyline points="2 11 12 20 22 11"></polyline>
+                                <path d="M12 2v18"></path>
+                            </svg>
+                        </div>
+                        <h2 class="gradient-text">The Integrity Protocol</h2>
+                    </div>
+                    <div class="trust-body">
+                        <h3>Zero Upfront. Proof Focused.</h3>
+                        <p>I operate on a simple foundation of trust: **Results First, Payment Later.** I complete the entire development cycle to your satisfaction before any financial transaction is initiated. Your project, your vision—fully realized before you spend a single cent.</p>
+                        <ul class="trust-list">
+                            <li><span>0%</span> Upfront Deposit Required</li>
+                            <li><span>100%</span> Satisfaction Verification</li>
+                            <li><span>Secure</span> End-to-End Delivery</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="contact-wrapper glass-card">
+                    <h2>Initiate Contact</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Identity</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Signal Frequency (Email)</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required placeholder=" "></textarea>
+                            <label for="message">Transmission</label>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Transmission</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nozel. All systems nominal.</p>
+    </footer>
+
+    <!-- Nozzy Chatbot -->
+    <div id="nozzy-container">
+        <div id="nozzy-ghost" title="Chat with Nozzy">
+            <!-- Simple Ghost SVG -->
+            <svg viewBox="0 0 100 100" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M50 10 C30 10 15 25 15 50 V90 L25 80 L35 90 L50 80 L65 90 L75 80 L85 90 V50 C85 25 70 10 50 10 Z M35 40 A5 5 0 1 1 35 50 A5 5 0 0 1 35 40 Z M65 40 A5 5 0 1 1 65 50 A5 5 0 0 1 65 40 Z"
+                    opacity="0.9" />
+            </svg>
+        </div>
+
+        <!-- Domain Expired Alert (Triggered on Project Clicks) -->
+        <div id="server-error-modal" class="modal-overlay">
+            <div class="modal-content glass-card">
+                <div class="modal-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="#ff3333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                    <h3>Project Offline</h3>
+                </div>
+                <p>The domain for this project has expired. Access to the live preview is temporarily restricted.</p>
+                <button id="close-modal-btn" class="modal-close-btn">
+                    <span>Acknowledge</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="chat-window" class="chat-window">
+            <div class="chat-header">
+                <h3>
+                    <div class="status-dot"></div> Nozzy
+                </h3>
+                <button id="close-chat" class="close-chat">&times;</button>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will appear here -->
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Type a message...">
+                <button id="send-btn">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>

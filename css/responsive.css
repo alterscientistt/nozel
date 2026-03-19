@@ -1,0 +1,195 @@
+/* Responsive Design System */
+
+/* =========================================
+   TABLETS & SMALL LAPTOPS (Max Width: 1024px)
+   ========================================= */
+@media (max-width: 1024px) {
+
+    /* Adjust Container Widths */
+    .container {
+        width: 90%;
+    }
+
+    /* Scaling Typography */
+    html {
+        font-size: 15px;
+    }
+
+    #hero h1 {
+        font-size: clamp(3rem, 6vw, 6rem);
+    }
+
+    /* Layout Adjustments */
+    .about-grid,
+    .capabilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columns for tablet */
+    }
+
+    /* 3D Scene Adjustment */
+    #canvas-container {
+        opacity: 0.5;
+        /* Fade out slightly so text pops more */
+    }
+}
+
+/* =========================================
+   MOBILES & PHABLETS (Max Width: 768px)
+   ========================================= */
+@media (max-width: 768px) {
+
+    /* --- Navigation --- */
+    .menu-toggle {
+        display: flex;
+        /* Show Hamburger */
+        flex-direction: column;
+        cursor: pointer;
+        gap: 6px;
+        z-index: 200;
+        margin-right: 10px;
+    }
+
+    .menu-toggle .bar {
+        width: 30px;
+        height: 3px;
+        background-color: white;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+    }
+
+    /* Hamburger Animation */
+    .menu-toggle.is-active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.is-active .bar:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .menu-toggle.is-active .bar:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        /* Full width on mobile */
+        height: 100vh;
+        background: rgba(5, 5, 5, 0.98);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: right 0.4s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+        z-index: 150;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .nav-links li {
+        margin: 1.5rem 0;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.3s ease;
+    }
+
+    .nav-links.active li {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.2s;
+        /* Stagger effect handled generally or via JS, minimal here */
+    }
+
+    .nav-links a {
+        font-size: 2rem;
+    }
+
+    /* --- Sections --- */
+    #hero {
+        padding: 0 5%;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .about-grid,
+    .project-grid,
+    .stats-grid,
+    .process-timeline,
+    .testimonial-grid,
+    .capabilities-grid,
+    .trust-card {
+        grid-template-columns: 1fr;
+        /* Stack cards */
+    }
+
+    .trust-card {
+        padding: 3rem 1.5rem;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .trust-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .trust-list {
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    /* --- Social Sidebar --- */
+    .social-sidebar {
+        display: flex;
+        flex-direction: column;
+        /* Keep vertical */
+        position: fixed;
+        /* Keep fixed */
+        left: 1rem;
+        /* Slightly closer to edge */
+        bottom: 1.5rem;
+        width: auto;
+        margin-bottom: 0;
+        z-index: 90;
+    }
+
+    .social-link {
+        width: 40px;
+        /* Smaller icons */
+        height: 40px;
+    }
+
+    .social-link svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .monitor-line {
+        height: 60px;
+        /* Shorter line */
+        display: block;
+        /* Keep the line */
+    }
+
+    /* --- Chatbot --- */
+    #nozzy-container {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .chat-window {
+        width: calc(100vw - 40px);
+        right: -10px;
+        bottom: 70px;
+        height: 50vh;
+    }
+}
